@@ -1,0 +1,68 @@
+{
+ "id": "w144",
+ "repo": "hino-gire",
+ "repository": "https://github.com/boku-kai/hino-gire",
+ "title": "日野切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/132.jpg",
+     "thumb": "ndl/1017892/thumbs/132.jpg",
+     "frame": 132,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000132",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      760,
+      456,
+      912,
+      1632
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/118.jpg",
+     "thumb": "ndl/1907743/thumbs/118.jpg",
+     "frame": 118,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000118",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      598,
+      532,
+      1388,
+      2468
+     ]
+    }
+   ]
+  }
+ ]
+}
